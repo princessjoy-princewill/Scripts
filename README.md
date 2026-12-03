@@ -6,5 +6,5 @@ A collection of foundational Bash scripts built while learning Linux shell autom
 ## 📂 Included Scripts
 
 * [`timelog.sh`](./timelog.sh) — An infinite loop script that logs custom timestamps into a text file.
-* [`analyse-logs.sh`](./analyse-logs.sh) - A script that monitors logs, error patterns and curates reports.
+* [`log-error-finder`](./log-error-finder) - A script that monitors logs, error patterns and curates reports.
 * 
