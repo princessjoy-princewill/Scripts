@@ -1,6 +1,8 @@
 analysing log files...
 ======================
 
+Report generated: Wed Dec  9 01:57:22 GMT 2026
+
 List of log files within logs directory
 ./system.log
 ./application.log

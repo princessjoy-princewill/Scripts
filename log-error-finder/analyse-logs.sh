@@ -8,6 +8,8 @@ REPORT_FILE="log_analysis_report.txt"
 echo "analysing log files..." > "$REPORT_FILE"
 echo "======================" >> "$REPORT_FILE"
 
+echo -e "\nReport generated: $(date)" >> "$REPORT_FILE"
+
 echo -e "\nList of log files within logs directory" >> "$REPORT_FILE"
 LOG_FILES=$(find "$LOG_DIR" -name "*.log")
 echo "$LOG_FILES" >> "$REPORT_FILE"
