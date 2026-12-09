@@ -2,7 +2,7 @@
 
 LOG_DIR="."
 ERROR_PATTERNS=("ERROR" "FATAL" "CRITICAL")
-REPORT_FILE="/home/cloudnative/logs/log_analysis_report.txt"
+REPORT_FILE="log_analysis_report.txt"
 
 
 echo "analysing log files..." > "$REPORT_FILE"
